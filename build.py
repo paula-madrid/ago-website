@@ -131,7 +131,7 @@ BODY = f'''
   <a class="nav" href="#">Work</a>
   </div>
 </div>
-<footer class="foot">© 2026 Applied Graphics Office</footer>
+<footer class="foot">© 2026 Applied Graphics Office · CVR 46891651 · Valby</footer>
 
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged images">
   <button class="lb-close" type="button" aria-label="Close"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2 2 14"/></svg></button>
