@@ -17,6 +17,10 @@ PROJECTS = [
     dict(slug="mitgera-11", title="Mitgera 11", tags=["Visual Identity", "Editorial Design", "Print Design"],
          text="Identity and sales dossier for Mitgera 11, a twenty-two-home development in Tarragona’s Part Baixa. The name, Catalan for party wall, sets the tone for the wordmark and for a boxed ring binder covering the location, the building, the apartment types and the specifications.",
          year="2026", credit=("Context", "Llavor Homes"), images=11),
+    dict(slug="ago-identity", title="Applied Graphics Office", tags=["Visual Identity", "Print Design"],
+         text="Identity for the studio itself, built from print production marks. A registration target reduced to its simplest form, a circle in four quarters, and a wordmark with no ornament.",
+         year="2026", images=6,
+         alts=['Envelope sealed with the four-quarter circle sticker, beside a business card with the wordmark and contact details, on stone', 'Letterhead on a stack of coloured paper, with a white envelope and tracing paper', 'Archive card with the studio header and a row of four colour squares, above form fields','Fanned swatch cards in grey, yellow, terracotta and blue, labelled with the service groups, on cork', 'Three wooden pencils printed with the wordmark, in a white box, on stone', 'Stack of white cards with the four-quarter circle in the centre, on stone']),
     dict(slug="bhq-signage", title="BHQ Signage & Wayfinding", tags=["Signage & Wayfinding", "Icon Design"],
          text="An iconography and signage system for BIG’s headquarters in Copenhagen, from the floor directory and door signs to the pictograms on them. One grid, one line weight: every icon belongs to the same family.",
          year="2022", credit=("Studio", "BIG"), images=8, videos=[1]),
@@ -39,6 +43,10 @@ PROJECTS = [
     dict(slug="munsell-color-system", title="Munsell Color System", tags=["Infographic Design"],
          text="An infographic of the Munsell Color System, developed by Albert H. Munsell in the early 20th century, which classifies colour by hue, value and chroma. Modelled in Rhinoceros 3D and refined in Illustrator and InDesign.",
          year="2024", images=5, videos=[1]),
+    dict(slug="moon-map", title="Geologic Map of the Near Side of the Moon", tags=["Infographic Design"],
+         text="A redrawing of the geologic map of the Moon’s near side, first published by the U.S. Geological Survey in 1971 by Don E. Wilhelms and John F. McCauley. The detail of the original is kept and the colour palette is new. Redrawn in Illustrator and Photoshop.",
+         year="2024", credit=("Source", "U.S. Geological Survey, 1971"), images=5,
+         alts=['The map framed above a bed, beside a white mushroom lamp', 'The full map printed on paper, laid on a wooden floor beside a rug, with the legend along the bottom', 'Detail of Mare Tranquillitatis and the Apollo 11 landing site', 'Detail of the southern highlands, from Purbach and Walter to Maurolycus and Tycho', 'Detail of the eastern limb at Mare Fecunditatis, with the credit line set vertically in the margin']),
 ]
 
 INFO = [
