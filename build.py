@@ -46,7 +46,7 @@ PROJECTS = [
     dict(slug="moon-map", title="Geologic Map of the Near Side of the Moon", tags=["Infographic Design"],
          text="A redrawing of the geologic map of the Moon’s near side, first published by the U.S. Geological Survey in 1971 by Don E. Wilhelms and John F. McCauley. The detail of the original is kept and the colour palette is new. Redrawn in Illustrator and Photoshop.",
          year="2024", credit=("Source", "U.S. Geological Survey, 1971"), images=6,
-         alts=['The map framed above a bed, beside a white mushroom lamp', 'Close-up of the printed map curling off a wooden floor, with the scale bar and the start of the legend', 'The full map printed on paper, laid on a wooden floor beside a rug, with the legend along the bottom', 'Detail of Mare Tranquillitatis and the Apollo 11 landing site', 'Detail of the southern highlands, from Purbach and Walter to Maurolycus and Tycho', 'Detail of the eastern limb at Mare Fecunditatis, with the credit line set vertically in the margin']),
+         alts=['The full map printed on paper, laid on a wooden floor, with the legend along the bottom', 'The map framed above a bed, beside a white mushroom lamp', 'Close-up of the printed map curling off a wooden floor, with the scale bar and the start of the legend', 'Detail of Mare Tranquillitatis and the Apollo 11 landing site', 'Detail of the southern highlands, from Purbach and Walter to Maurolycus and Tycho', 'Detail of the eastern limb at Mare Fecunditatis, with the credit line set vertically in the margin']),
 ]
 
 INFO = [
