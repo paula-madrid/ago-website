@@ -17,10 +17,6 @@ PROJECTS = [
     dict(slug="mitgera-11", title="Mitgera 11", tags=["Visual Identity", "Editorial Design", "Print Design"],
          text="Identity and sales dossier for Mitgera 11, a twenty-two-home development in Tarragona’s Part Baixa. The name, Catalan for party wall, sets the tone for the wordmark and for a boxed ring binder covering the location, the building, the apartment types and the specifications.",
          year="2026", credit=("Context", "Llavor Homes"), images=11),
-    dict(slug="ago-identity", title="Applied Graphics Office", tags=["Visual Identity", "Print Design"],
-         text="Identity for the studio itself, built from print production marks. A registration target reduced to its simplest form, a circle in four quarters, and a wordmark with no ornament.",
-         year="2026", images=6,
-         alts=['Three wooden pencils printed with the wordmark, in a white box, on stone', 'Archive card with the studio header and a row of four colour squares, above form fields', 'Envelope sealed with the four-quarter circle sticker, beside a business card with the wordmark and contact details, on stone', 'Letterhead on a stack of coloured paper, with a white envelope and tracing paper', 'Stack of white cards with the four-quarter circle in the centre, on stone', 'Fanned swatch cards in grey, yellow, terracotta and blue, labelled with the service groups, on cork']),
     dict(slug="bhq-signage", title="BHQ Signage & Wayfinding", tags=["Signage & Wayfinding", "Icon Design"],
          text="An iconography and signage system for BIG’s headquarters in Copenhagen, from the floor directory and door signs to the pictograms on them. One grid, one line weight: every icon belongs to the same family.",
          year="2022", credit=("Studio", "BIG"), images=8, videos=[1]),
@@ -47,6 +43,10 @@ PROJECTS = [
          text="A redrawing of the geologic map of the Moon’s near side, first published by the U.S. Geological Survey in 1971 by Don E. Wilhelms and John F. McCauley. The detail of the original is kept and the colour palette is new. Redrawn in Illustrator and Photoshop.",
          year="2024", credit=("Source", "U.S. Geological Survey, 1971"), images=6,
          alts=['The full map printed on paper, laid on a wooden floor, with the legend along the bottom', 'The map framed above a bed, beside a white mushroom lamp', 'Close-up of the printed map curling off a wooden floor, with the scale bar and the start of the legend', 'Detail of Mare Tranquillitatis and the Apollo 11 landing site', 'Detail of the southern highlands, from Purbach and Walter to Maurolycus and Tycho', 'Detail of the eastern limb at Mare Fecunditatis, with the credit line set vertically in the margin']),
+    dict(slug="ago-identity", title="Applied Graphics Office", tags=["Visual Identity", "Print Design"],
+         text="Identity for the studio itself, built from print production marks. A registration target reduced to its simplest form, a circle in four quarters, and a wordmark with no ornament.",
+         year="2026", images=6,
+         alts=['Three wooden pencils printed with the wordmark, in a white box, on stone', 'Archive card with the studio header and a row of four colour squares, above form fields', 'Envelope sealed with the four-quarter circle sticker, beside a business card with the wordmark and contact details, on stone', 'Letterhead on a stack of coloured paper, with a white envelope and tracing paper', 'Stack of white cards with the four-quarter circle in the centre, on stone', 'Fanned swatch cards in grey, yellow, terracotta and blue, labelled with the service groups, on cork']),
 ]
 
 INFO = [
