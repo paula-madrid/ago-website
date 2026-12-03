@@ -51,7 +51,7 @@ PROJECTS = [
 
 INFO = [
     "is a design studio founded by Paula Madrid, working at the intersection of space, information and graphic design.",
-    "The studio focuses on editorial design, visual identity, information design, and signage and wayfinding for studios, institutions and cultural projects, locally and internationally. With a background in architecture, it treats graphic design as part of how things are built and understood: not something applied afterwards, but a layer of how a project is read, navigated and communicated, from the identity system to the printed page, the screen and the finished space.",
+    "The studio focuses on editorial design, visual identity, information design, and signage and wayfinding for practices, institutions and cultural projects, locally and internationally. With a background in architecture, it treats graphic design as part of how things are built and understood: not something applied afterwards, but a layer of how a project is read, navigated and communicated, from the identity system to the printed page, the screen and the finished space.",
 ]
 EMAIL = "hi@appliedgraphicsoffice.com"
 INSTAGRAM = "appliedgraphicsoffice"
