@@ -23,7 +23,7 @@ PROJECTS = [
          year="2026", credit=("Context", "Llavor Homes"), images=10),
     dict(slug="bhq-signage", title="BHQ Signage & Wayfinding", tags=["Signage & Wayfinding", "Icon Design"],
          text="An iconography and signage system for BIG’s headquarters in Copenhagen, from the floor directory and door signs to the pictograms on them. One grid, one line weight: every icon belongs to the same family.",
-         year="2022", credit=("Studio", "BIG"), images=8, videos=[1]),
+         year="2022", credit=("Studio", "BIG"), images=10, videos=[1]),
     dict(slug="park-residences", title="Park Residences", tags=["Editorial Design", "Print Design", "Project Documentation"],
          text="Sales dossier for two timber buildings by Proforma Studio in an apricot orchard in Goght, Armenia. The architects’ drawings are redrawn as one set, from the site to each apartment.",
          year="2026", credit=("Context", "Architecture by Proforma"), images=8),
