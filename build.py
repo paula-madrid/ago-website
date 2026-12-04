@@ -10,7 +10,7 @@ ROOT = pathlib.Path(__file__).parent
 PROJECTS = [
     dict(slug="formgiving-book", title="Formgiving Book", tags=["Editorial Design", "Project Documentation"],
          text="Catalogue accompanying the Formgiving exhibition at the Danish Architecture Center in Copenhagen. The publication explores BIG’s ideas on how architecture can respond to the challenges shaping our planet.",
-         year="2020", credit=("Studio", "BIG"), press=[('designboom', 'https://www.designboom.com/architecture/big-formgiving-an-architectural-future-history-taschen-12-19-2020/'), ('TASCHEN', 'https://www.taschen.com/en/books/architecture-design/04679/big-formgiving-an-architectural-future-history/'), ('art4d', 'https://art4d.com/en/2021/01/big-formgiving')], images=6),
+         year="2020", credit=("Studio", "BIG"), team=["Geetika Bhutani", "Ipek Akin", "Jesslyn Guntur", "Morgan Day"], press=[('designboom', 'https://www.designboom.com/architecture/big-formgiving-an-architectural-future-history-taschen-12-19-2020/'), ('TASCHEN', 'https://www.taschen.com/en/books/architecture-design/04679/big-formgiving-an-architectural-future-history/'), ('art4d', 'https://art4d.com/en/2021/01/big-formgiving')], images=6),
     dict(slug="pallet-tyre-iroko", title="Pallet, Tyre, Iroko", tags=["Editorial Design", "Print Design", "Project Documentation"],
          text="Publication for a dwelling module in Makeni, Sierra Leone, built from pallets, used tyres and iroko. The construction drawings are redrawn alongside the site, climate and assembly sequence.",
          year="2016", images=17,
@@ -35,7 +35,7 @@ PROJECTS = [
          year="2019", credit=("Studio", "BIG"), press=[('designboom', 'https://www.designboom.com/architecture/bjarke-ingels-group-formgiving-exhibition-copenhagen-06-12-2019/'), ('DAC', 'https://dac.dk/en/exhibitions/big-presents-formgiving'), ('Scandinavian Design', 'https://scandinaviandesign.com/explore-bigs-world-of-form-and-color-danish-architecture-centre/')], images=7),
     dict(slug="architects-guide", title="The Architect’s Guide to the Galaxy", tags=["Editorial Design", "3D Illustration"],
          text="Publication developed alongside BIG’s Mars Science City project, exploring the challenges and opportunities of designing architecture on other planets. Rather than a scientific manual, it presents space exploration through an accessible and engaging visual format.",
-         year="2018", credit=("Studio", "BIG"), images=12),
+         year="2018", credit=("Studio", "BIG"), team=["Alex Niemantsverdriet", "Dimitrie Grigorescu", "Scott Moon"], images=12),
     dict(slug="munsell-color-system", title="Munsell Color System", tags=["Infographic Design"],
          text="An infographic of the Munsell Color System, developed by Albert H. Munsell in the early 20th century, which classifies colour by hue, value and chroma. Modelled in Rhinoceros 3D and refined in Illustrator and InDesign.",
          year="2024", images=5, videos=[1]),
@@ -65,6 +65,12 @@ def credit(p):
     return f'<br>{e(p["credit"][0])}: {e(p["credit"][1])}'
 
 
+def team(p):
+    if not p.get("team"):
+        return ""
+    return f'<br>Team: {e(", ".join(p["team"]))}'
+
+
 def press(p):
     if not p.get("press"):
         return ""
@@ -90,7 +96,7 @@ def project(p, i=0):
     </div>
     <div class="body">
       <p>{e(p["text"])}</p>
-      <p class="meta">Year: {e(p["year"])}{credit(p)}{press(p)}</p>
+      <p class="meta">Year: {e(p["year"])}{credit(p)}{team(p)}{press(p)}</p>
     </div>
     <div class="slides" data-count="{p["images"]}">
       <button class="frame" type="button" aria-label="Enlarge {e(p["title"])}">{slides}</button>
