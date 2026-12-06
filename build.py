@@ -32,7 +32,7 @@ PROJECTS = [
          year="2022", credit=("Context", "Extiv Expeditions"), images=14),
     dict(slug="formgiving-exhibition", title="Formgiving Exhibition", tags=["Visual Identity", "Print Design", "Exhibition Design", "Project Documentation"],
          text="Graphic design for BIG’s largest exhibition to date at the Danish Architecture Center in Copenhagen, including posters, flyers, and maps. The exhibition explored the evolution of life from the Big Bang to possible futures through a chronological journey.",
-         year="2019", credit=("Studio", "BIG"), press=[('designboom', 'https://www.designboom.com/architecture/bjarke-ingels-group-formgiving-exhibition-copenhagen-06-12-2019/'), ('DAC', 'https://dac.dk/en/exhibitions/big-presents-formgiving'), ('Scandinavian Design', 'https://scandinaviandesign.com/explore-bigs-world-of-form-and-color-danish-architecture-centre/')], images=7),
+         year="2019", credit=("Studio", "BIG"), photo="Rasmus Hjortshøj", press=[('designboom', 'https://www.designboom.com/architecture/bjarke-ingels-group-formgiving-exhibition-copenhagen-06-12-2019/'), ('DAC', 'https://dac.dk/en/exhibitions/big-presents-formgiving'), ('Scandinavian Design', 'https://scandinaviandesign.com/explore-bigs-world-of-form-and-color-danish-architecture-centre/')], images=7),
     dict(slug="architects-guide", title="The Architect’s Guide to the Galaxy", tags=["Editorial Design", "3D Illustration"],
          text="Publication developed alongside BIG’s Mars Science City project, exploring the challenges and opportunities of designing architecture on other planets. Rather than a scientific manual, it presents space exploration through an accessible and engaging visual format.",
          year="2018", credit=("Studio", "BIG"), team=["Alex Niemantsverdriet", "Dimitrie Grigorescu", "Scott Moon"], images=12),
@@ -71,6 +71,12 @@ def team(p):
     return f'<br>Team: {e(", ".join(p["team"]))}'
 
 
+def photo(p):
+    if not p.get("photo"):
+        return ""
+    return f'<br>Photography: {e(p["photo"])}'
+
+
 def press(p):
     if not p.get("press"):
         return ""
@@ -96,7 +102,7 @@ def project(p, i=0):
     </div>
     <div class="body">
       <p>{e(p["text"])}</p>
-      <p class="meta">Year: {e(p["year"])}{credit(p)}{team(p)}{press(p)}</p>
+      <p class="meta">Year: {e(p["year"])}{credit(p)}{team(p)}{photo(p)}{press(p)}</p>
     </div>
     <div class="slides" data-count="{p["images"]}">
       <button class="frame" type="button" aria-label="Enlarge {e(p["title"])}">{slides}</button>
