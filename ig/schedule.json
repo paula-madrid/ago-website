@@ -3,28 +3,15 @@
  "note": "Posted weekly by a scheduled task via Windsor. Only entries with approved=true are posted.",
  "posts": [
   {
-   "n": 7,
-   "date": "2026-12-08",
-   "images": [
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/07-iroko-1_cover.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/07-iroko-1_slide2.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/07-iroko-1_slide3.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/07-iroko-1_slide4.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/07-iroko-1_slide5.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/07-iroko-1_closed.jpg"
-   ],
-   "caption": "Pallet, Tyre, Iroko. A housing module for Makeni, Sierra Leone. 2016.",
-   "approved": true
-  },
-  {
    "n": 8,
-   "date": "2026-12-15",
+   "date": "2026-12-09",
    "images": [
     "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_slide1.jpg",
     "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_slide2.jpg",
     "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_slide3.jpg",
     "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_open_1.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_open_2.jpg"
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_open_2.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/09-iroko-3_cover.jpg"
    ],
    "caption": "Most of this house was made for something else first. Pallets, tyres and steel angles travel everywhere in the same sizes and are left behind everywhere, so the module starts from them rather than from new parts.",
    "approved": true
@@ -137,6 +124,12 @@
     "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/06-letterhead-carousel_slide1.jpg",
     "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/06-letterhead-carousel_slide2.jpg"
    ]
+  },
+  {
+   "n": 7,
+   "date": "2026-12-08",
+   "media_id": "18121848616813689",
+   "caption": "Pallet, Tyre, Iroko. A housing module for Makeni, Sierra Leone."
   }
  ]
 }
