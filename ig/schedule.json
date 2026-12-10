@@ -59,18 +59,27 @@
   {
    "n": 15,
    "date": "2027-01-19",
-   "images": [],
+   "images": [
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-2_slide1.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-2_slide2.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-2_slide3.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-2_slide4.jpg"
+   ],
    "caption": "Planets and moons compared, down to eight places where people might one day live.",
-   "approved": false,
-   "note": "full-size open-book slides not found yet"
+   "approved": true
   },
   {
    "n": 16,
    "date": "2027-01-26",
-   "images": [],
+   "images": [
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-3_slide1.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-3_slide2.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-3_slide3.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-3_slide4.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-3_slide5.jpg"
+   ],
    "caption": "A house for every climate on Earth, then a case study on Mars.",
-   "approved": false,
-   "note": "full-size open-book slides not found yet"
+   "approved": true
   }
  ],
  "posted": [
