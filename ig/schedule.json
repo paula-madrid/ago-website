@@ -3,20 +3,6 @@
  "note": "Posted weekly by a scheduled task via Windsor. Only entries with approved=true are posted.",
  "posts": [
   {
-   "n": 8,
-   "date": "2026-12-09",
-   "images": [
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_slide1.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_slide2.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_slide3.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_open_1.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_open_2.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/09-iroko-3_cover.jpg"
-   ],
-   "caption": "Most of this house was made for something else first. Pallets, tyres and steel angles travel everywhere in the same sizes and are left behind everywhere, so the module starts from them rather than from new parts.",
-   "approved": true
-  },
-  {
    "n": 9,
    "date": "2026-12-22",
    "images": [
@@ -130,6 +116,20 @@
    "date": "2026-12-08",
    "media_id": "18121848616813689",
    "caption": "Pallet, Tyre, Iroko. A housing module for Makeni, Sierra Leone."
+  },
+  {
+   "n": 8,
+   "date": "2026-12-09",
+   "images": [
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_slide1.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_slide2.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_slide3.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_open_1.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/08-iroko-2_open_2.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/09-iroko-3_cover.jpg"
+   ],
+   "caption": "Most of this house was made for something else first. Pallets, tyres and steel angles travel everywhere in the same sizes and are left behind everywhere, so the module starts from them rather than from new parts.",
+   "media_id": "18152918656487687"
   }
  ]
 }
