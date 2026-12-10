@@ -1,73 +1,76 @@
 {
  "account": "17841419377846983",
- "note": "Posted weekly by a scheduled task via Windsor. Only entries with approved=true are posted.",
+ "note": "Posted weekly (Tuesdays 6:47 Copenhagen) by a scheduled task via Windsor. The preview artifact is the source of truth. Only entries with approved=true are posted.",
  "posts": [
   {
    "n": 10,
-   "date": "2027-01-05",
+   "date": "2026-12-15",
    "images": [
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/10-architects-guide-1_slide1.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/10-architects-guide-1_slide2.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/10-architects-guide-1_slide3.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/10-architects-guide-1_slide4.jpg"
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide1.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide2.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide3.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide4.jpg"
    ],
-   "caption": "The Architect's Guide to the Galaxy, at BIG. 2018.",
-   "approved": false
+   "caption": "Geologic Map of the Near Side of the Moon.",
+   "approved": true
   },
   {
    "n": 11,
-   "date": "2027-01-12",
+   "date": "2026-12-22",
    "images": [
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/11-architects-guide-2_slide1.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/11-architects-guide-2_slide2.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/11-architects-guide-2_slide3.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/11-architects-guide-2_slide4.jpg"
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-2_slide1.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-2_slide2.jpg"
    ],
-   "caption": "Igloo, yurt, nipa hut. Building for the climate at hand.",
-   "approved": false
+   "caption": "First published by Don E. Wilhelms and John F. McCauley for the U.S. Geological Survey. Redrawn with a new palette, every detail kept.",
+   "approved": true
   },
   {
    "n": 12,
-   "date": "2027-01-19",
+   "date": "2026-12-29",
    "images": [
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/12-architects-guide-3_slide1.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/12-architects-guide-3_slide2.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/12-architects-guide-3_slide3.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/12-architects-guide-3_slide4.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/12-architects-guide-3_slide5.jpg"
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/formgiving-1_slide1.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/formgiving-1_slide2.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/formgiving-1_slide3.jpg"
    ],
-   "caption": "Earth, the moon, Mars, and further out.",
-   "approved": false
+   "caption": "Formgiving, at BIG. An exhibition at the Danish Architecture Center, Copenhagen, with the projects grouped by the gift each one gives. A folded map through the room, a poster for each gift.",
+   "approved": true
   },
   {
    "n": 13,
-   "date": "2027-01-26",
+   "date": "2027-01-05",
    "images": [
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/13-formgiving-exhibition-1_slide1.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/13-formgiving-exhibition-1_slide2.jpg"
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/formgiving-2_slide1.jpg"
    ],
-   "caption": "Formgiving exhibition, at BIG. Copenhagen, 2019.",
-   "approved": false
+   "caption": "The poster: ten colours drawn out from a single point, one for each gift.",
+   "approved": true
   },
   {
    "n": 14,
-   "date": "2027-02-02",
+   "date": "2027-01-12",
    "images": [
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/14-formgiving-exhibition-2_slide1.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/14-formgiving-exhibition-2_slide2.jpg"
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-1_slide1.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-1_slide2.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-1_slide3.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/agtg-1_slide4.jpg"
    ],
-   "caption": "Pool, show, lift, host, respond, adapt.",
-   "approved": false
+   "caption": "The Architect's Guide to the Galaxy, at BIG. A companion book to Mars Science City. Team: Alex Niemantsverdriet, Dimitrie Grigorescu, Scott Moon.",
+   "approved": true
   },
   {
    "n": 15,
-   "date": "2027-02-09",
-   "images": [
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/15-formgiving-exhibition-3_slide1.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/15-formgiving-exhibition-3_slide2.jpg"
-   ],
-   "caption": "Handouts for a room full of models.",
-   "approved": false
+   "date": "2027-01-19",
+   "images": [],
+   "caption": "Planets and moons compared, down to eight places where people might one day live.",
+   "approved": false,
+   "note": "full-size open-book slides not found yet"
+  },
+  {
+   "n": 16,
+   "date": "2027-01-26",
+   "images": [],
+   "caption": "A house for every climate on Earth, then a case study on Mars.",
+   "approved": false,
+   "note": "full-size open-book slides not found yet"
   }
  ],
  "posted": [
