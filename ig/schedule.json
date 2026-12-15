@@ -3,18 +3,6 @@
  "note": "Posted weekly (Tuesdays 6:47 Copenhagen) by a scheduled task via Windsor. The preview artifact is the source of truth. Only entries with approved=true are posted.",
  "posts": [
   {
-   "n": 10,
-   "date": "2026-12-15",
-   "images": [
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide1.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide2.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide3.jpg",
-    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide4.jpg"
-   ],
-   "caption": "Geologic Map of the Near Side of the Moon.",
-   "approved": true
-  },
-  {
    "n": 11,
    "date": "2026-12-22",
    "images": [
@@ -142,6 +130,18 @@
    ],
    "caption": "A kraft cover and an open spine sewn in red thread. Inside, the technical drawings lead and the text keeps out of their way.",
    "media_id": "18124649887959861"
+  },
+  {
+   "n": 10,
+   "date": "2026-12-15",
+   "images": [
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide1.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide2.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide3.jpg",
+    "https://raw.githubusercontent.com/paula-madrid/ago-website/instagram/ig/moon-1_slide4.jpg"
+   ],
+   "caption": "Geologic Map of the Near Side of the Moon.",
+   "media_id": "18361941694217928"
   }
  ]
 }
